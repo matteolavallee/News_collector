@@ -51,6 +51,7 @@ Pour respecter les droits d'auteur, **aucun contenu intégral d'article n'est st
 1.  **Cloner le repo :**
     ```bash
     git clone https://github.com/matteolavallee/news_collector.git
+    ```
 2.  **Base de données :**
     Importer le fichier `db/schema_database.sql` dans votre base MySQL.
 3.  **Python :**
@@ -75,6 +76,12 @@ Pour respecter les droits d'auteur, **aucun contenu intégral d'article n'est st
 * Lancer le serveur web.
 * Exécuter `backend/scripts/fetch_news.php` pour remplir la base avec des articles.
 * Accéder à `public/index.php`.
+
+
+---
+
+### ⚠️ Note sur le projet
+> Ce projet est un prototype personnel réalisé en quelques semaines durant ma première année d'études (L1) pour explorer l'intégration de LLM locaux. L'accent a été mis sur l'architecture fonctionnelle plutôt que sur la sécurité ou l'optimisation, ce code n'ayant pas vocation à être utilisé en production. Cette V1 sert de preuve de concept avant une refonte complète sous une stack moderne (FastAPI, Docker, Next.js).
 
 ## 🔮 Roadmap vers la V2
 
