@@ -1,0 +1,14 @@
+/* Pour les cartes horizontales */
+.img-left-lg {
+    border-top-left-radius: 0.25rem;
+}
+
+/* Pour les cartes verticales (petit écran) */
+@media (max-width: 991.98px) { /* lg- breakpoint */
+    .img-left-lg {
+        border-top-left-radius: 0.25rem;
+        border-top-right-radius: 0.25rem;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+}

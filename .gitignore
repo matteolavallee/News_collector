@@ -1,0 +1,11 @@
+.env
+__pycache__/
+
+# Ignore le contenu des dossiers de données, mais pas les dossiers eux-mêmes.
+/data/cache/articles/*
+/data/cache/summaries/*
+/data/logs/*
+/data/run/*
+
+# Fait une exception pour les fichiers .gitkeep pour préserver la structure des dossiers.
+!/data/**/.gitkeep
